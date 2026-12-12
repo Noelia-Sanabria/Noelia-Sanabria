@@ -3,302 +3,686 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Noelia Elisabet Sanabria | Desarrollo de Software y Web</title>
-  <meta name="description" content="Sitio profesional de Noelia Elisabet Sanabria, desarrolladora de software y desarrolladora web.">
+  <title>Noelia Elisabet Sanabria | Desarrolladora de Software &amp; Web</title>
+  <meta name="description" content="CV y portfolio profesional de Noelia Elisabet Sanabria, Técnica Superior en Desarrollo de Software (ISTEA, promedio 8.8). Backend .NET, C#, TypeScript, JavaScript y desarrollo web.">
   <meta name="author" content="Noelia Elisabet Sanabria">
   <meta name="robots" content="index,follow">
-  <style>
-    :root{
-      --bg:#f7f8fa;
-      --surface:#ffffff;
-      --text:#17191d;
-      --muted:#667085;
-      --line:#e5e7eb;
-      --accent:#1f6feb;
-      --accent-soft:#eef4ff;
-      --max:1080px;
-      --radius:18px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{
-      margin:0;
-      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      background:var(--bg);
-      color:var(--text);
-      line-height:1.6;
-    }
-    a{color:inherit}
-    .container{width:min(calc(100% - 40px),var(--max));margin-inline:auto}
-    header{
-      position:sticky;top:0;z-index:20;
-      background:rgba(247,248,250,.92);
-      backdrop-filter:blur(12px);
-      border-bottom:1px solid rgba(229,231,235,.9);
-    }
-    nav{
-      min-height:72px;
-      display:flex;align-items:center;justify-content:space-between;gap:24px;
-    }
-    .brand{text-decoration:none;font-weight:750;letter-spacing:-.02em}
-    .navlinks{display:flex;gap:22px;flex-wrap:wrap}
-    .navlinks a{font-size:.95rem;text-decoration:none;color:#4b5563}
-    .navlinks a:hover{color:var(--text)}
-    .hero{padding:108px 0 80px}
-    .eyebrow{
-      display:inline-flex;align-items:center;
-      padding:7px 11px;border-radius:999px;
-      background:var(--accent-soft);color:var(--accent);
-      font-size:.88rem;font-weight:700;
-    }
-    h1{
-      max-width:850px;
-      margin:22px 0 18px;
-      font-size:clamp(3rem,7vw,5.9rem);
-      letter-spacing:-.06em;line-height:.96;
-    }
-    .hero p{
-      max-width:690px;
-      color:var(--muted);
-      font-size:clamp(1.05rem,2vw,1.25rem);
-      margin:0;
-    }
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-    .btn{
-      display:inline-flex;align-items:center;justify-content:center;
-      min-height:46px;padding:0 18px;border-radius:12px;
-      text-decoration:none;font-weight:700;border:1px solid var(--line);
-      background:var(--surface);
-    }
-    .btn.primary{background:var(--text);color:#fff;border-color:var(--text)}
-    section{padding:72px 0}
-    .section-title{
-      display:grid;grid-template-columns:240px 1fr;gap:32px;
-      border-top:1px solid var(--line);padding-top:28px;
-    }
-    .section-title h2{font-size:1rem;margin:0;color:#374151}
-    .section-title > div > p{margin-top:0}
-    .lead{font-size:1.45rem;line-height:1.45;letter-spacing:-.02em;max-width:760px}
-    .muted{color:var(--muted)}
-    .grid{
-      display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:18px;margin-top:28px;
-    }
-    .card{
-      background:var(--surface);
-      border:1px solid var(--line);
-      border-radius:var(--radius);
-      padding:26px;
-    }
-    .card h3{margin:0 0 8px;font-size:1.15rem}
-    .card p{margin:0;color:var(--muted)}
-    .tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
-    .tag{
-      border:1px solid var(--line);
-      background:var(--surface);
-      padding:8px 11px;border-radius:999px;
-      font-size:.92rem;color:#374151;
-    }
-    .credential{
-      display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;
-      margin-top:28px;
-    }
-    .credential img{
-      width:100%;display:block;border-radius:14px;border:1px solid var(--line);
-    }
-    .credential a{color:var(--accent);font-weight:700}
-    .contact{
-      background:#17191d;color:#fff;border-radius:28px;
-      padding:46px;margin-top:28px;
-    }
-    .contact h3{font-size:clamp(1.8rem,4vw,3rem);margin:0 0 10px;letter-spacing:-.04em}
-    .contact p{color:#c8cdd5;max-width:650px}
-    .contact-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-    .contact .btn{background:#fff;color:#17191d;border-color:#fff}
-    footer{padding:30px 0 44px;color:var(--muted);font-size:.9rem}
-    footer .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    footer a{color:var(--muted)}
-    @media(max-width:760px){
-      .navlinks{display:none}
-      .hero{padding-top:78px}
-      .section-title,.credential{grid-template-columns:1fr}
-      .grid{grid-template-columns:1fr}
-      .contact{padding:30px}
-    }
-  </style>
+
+  <!-- Open Graph para compartir el link en LinkedIn y WhatsApp -->
+  <meta property="og:title" content="Noelia Elisabet Sanabria | Desarrolladora de Software &amp; Web">
+  <meta property="og:description" content="Portfolio profesional, proyectos en .NET y TypeScript, formación en ISTEA (promedio 8.8) y certificaciones.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noelia-sanabria.github.io/Noelia-Sanabria/">
+  <meta property="og:image" content="https://noelia-sanabria.github.io/Noelia-Sanabria/assets/noelia-sanabria.jpg">
+
+  <!-- Tipografías Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header>
-    <div class="container">
-      <nav aria-label="Navegación principal">
-        <a class="brand" href="#inicio">Noelia Elisabet Sanabria</a>
-        <div class="navlinks">
-          <a href="#perfil">Perfil</a>
-          <a href="#formacion">Formación</a>
-          <a href="#competencias">Competencias</a>
-          <a href="#certificaciones">Formación complementaria</a>
-          <a href="#contacto">Contacto</a>
-        </div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Encabezado y navegación -->
+  <header class="site-header" id="inicio">
+    <div class="container nav-bar">
+      <a class="brand" href="#inicio" aria-label="Inicio - Noelia Sanabria">
+        <span class="brand-mark" aria-hidden="true">NS</span>
+        <span class="brand-name">Noelia Sanabria</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#formacion">Formación</a>
+        <a href="#competencias">Stack</a>
+        <a href="#certificaciones">Certificados</a>
+        <a href="#contacto">Contacto</a>
       </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="btn btn-sm btn-outline" id="print-cv" type="button" title="Guardar o imprimir versión CV en PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>CV PDF</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="inicio">
+  <main id="contenido">
+    <!-- Hero / Presentación -->
     <section class="hero">
-      <div class="container">
-        <span class="eyebrow">Desarrollo de Software · Desarrollo Web</span>
-        <h1>Noelia Elisabet Sanabria</h1>
-        <p>
-          Desarrollo soluciones digitales con foco en aplicaciones web, software,
-          APIs, bases de datos y buenas prácticas de ingeniería de software.
-        </p>
-        <div class="actions">
-          <a class="btn primary" href="#contacto">Contacto profesional</a>
-          <a class="btn" href="#formacion">Ver formación</a>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Disponible para oportunidades · Córdoba, Argentina</span>
+          </div>
+
+          <h1>Noelia Elisabet Sanabria</h1>
+          <p class="hero-role">Desarrolladora de Software &amp; Web · Backend .NET &amp; Frontend</p>
+          <p class="hero-summary">
+            Técnica Superior en Desarrollo de Software (ISTEA) con foco en
+            <strong>arquitecturas limpias, microservicios en .NET 8 / C#, aplicaciones web modernas con TypeScript y JavaScript</strong>
+            y bases de datos relacionales y NoSQL. Combino base académica sólida con experiencia práctica en proyectos reales y trabajo colaborativo con Git.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5493516344279?text=Hola%20Noelia%2C%20vi%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20contactarte." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+            <a class="btn btn-secondary" href="mailto:noelitasanabria@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>noelitasanabria@gmail.com</span>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/Noelia-Sanabria" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/noelitas-sanabria-53bb44298/" target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Resumen de logros">
+            <div class="metric">
+              <dt>Promedio ISTEA</dt>
+              <dd class="mono">8.8 / 10</dd>
+            </div>
+            <div class="metric">
+              <dt>Plan de carrera</dt>
+              <dd class="mono">23 materias</dd>
+            </div>
+            <div class="metric">
+              <dt>Certificaciones</dt>
+              <dd class="mono">3 cursos</dd>
+            </div>
+            <div class="metric">
+              <dt>Modalidad</dt>
+              <dd>Remoto / Híbrido</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="portrait-frame">
+            <img
+              src="assets/noelia-sanabria.jpg"
+              alt="Foto profesional de Noelia Elisabet Sanabria"
+              width="420"
+              height="520"
+              loading="eager"
+            >
+          </div>
+          <div class="portrait-badge">
+            <span class="mono badge-label">Ubicación &amp; Contacto</span>
+            <strong>Córdoba, Argentina</strong>
+            <span>+54 9 351 634-4279</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="perfil">
-      <div class="container section-title">
-        <h2>Perfil</h2>
-        <div>
+    <!-- Sobre mí -->
+    <section class="section" id="sobre-mi">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-kicker mono">01 / Perfil</span>
+          <h2>Sobre mí</h2>
+        </div>
+
+        <div class="section-body reveal">
           <p class="lead">
-            Desarrolladora de software y desarrolladora web, con formación orientada
-            al análisis, diseño, construcción y mantenimiento de aplicaciones digitales.
+            Desarrollo software priorizando código limpio, arquitectura mantenible y soluciones prácticas centradas en las personas.
           </p>
           <p class="muted">
-            Trabajo con una mirada integral del desarrollo: desde la experiencia de usuario
-            y el frontend hasta la lógica de servidor, APIs, bases de datos, testing,
-            control de versiones y metodologías ágiles.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="formacion">
-      <div class="container section-title">
-        <h2>Formación</h2>
-        <div>
-          <div class="card">
-            <h3>Tecnicatura Superior en Desarrollo de Software</h3>
-            <p>
-              ISTEA · carrera de 2 años y 1.609 horas. Formación en programación,
-              bases de datos, aplicaciones web cliente y servidor, experiencia de usuario,
-              redes, ingeniería de software, aplicaciones móviles, testing y metodologías ágiles.
-            </p>
-            <p style="margin-top:14px">
-              <a href="https://www.istea.edu.ar/tecnicatura-superior-en-desarrollo-de-software"
-                 target="_blank" rel="noopener noreferrer">Ver programa oficial de ISTEA ↗</a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="competencias">
-      <div class="container section-title">
-        <h2>Competencias</h2>
-        <div>
-          <p class="lead">Áreas cubiertas por mi formación profesional.</p>
-          <div class="grid">
-            <article class="card">
-              <h3>Frontend y backend</h3>
-              <p>Desarrollo de aplicaciones web y trabajo con lógica de cliente y servidor.</p>
-            </article>
-            <article class="card">
-              <h3>APIs y microservicios</h3>
-              <p>Diseño e implementación de endpoints y conceptos de arquitectura orientada a servicios.</p>
-            </article>
-            <article class="card">
-              <h3>Bases de datos</h3>
-              <p>Diseño y desarrollo con bases de datos relacionales y no relacionales.</p>
-            </article>
-            <article class="card">
-              <h3>Ingeniería y calidad</h3>
-              <p>Análisis funcional, requerimientos, testing y aseguramiento de la calidad del software.</p>
-            </article>
-            <article class="card">
-              <h3>Control de versiones</h3>
-              <p>Uso de Git y GitHub para gestión de código fuente y trabajo colaborativo.</p>
-            </article>
-            <article class="card">
-              <h3>Gestión de proyectos</h3>
-              <p>Organización del trabajo de software mediante metodologías ágiles.</p>
-            </article>
-          </div>
-
-          <div class="tags" aria-label="Áreas adicionales">
-            <span class="tag">Experiencia de usuario</span>
-            <span class="tag">Aplicaciones móviles</span>
-            <span class="tag">Redes y servidores</span>
-            <span class="tag">DevOps y CI/CD</span>
-            <span class="tag">Testing</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="certificaciones">
-      <div class="container section-title">
-        <h2>Formación complementaria</h2>
-        <div>
-          <p class="lead">
-            Cursos y certificaciones que complementan mi formación principal en desarrollo de software.
+            Finalizando la <strong>Tecnicatura Superior en Desarrollo de Software en ISTEA</strong> (promedio 8.8), participé tanto en proyectos individuales como en equipos multidisciplinarios aplicando GitFlow, pruebas de software y metodologías ágiles. Me interesa seguir creciendo en roles <strong>Backend (.NET / C#)</strong> o <strong>Full Stack</strong> donde pueda aportar prolijidad técnica, aprendizaje rápido y compromiso con la calidad.
           </p>
 
-          <div class="grid">
-            <article class="card">
-              <h3>Desarrollo Web</h3>
-              <p>Coderhouse · 38 horas · 10 semanas · 2024</p>
-              <p style="margin-top:12px">
-                <a href="assets/certificado-desarrollo-web-coderhouse.png" target="_blank" rel="noopener noreferrer">
-                  Ver certificado ↗
-                </a>
-              </p>
+          <div class="pillars-grid">
+            <article class="card pillar">
+              <span class="pillar-icon" aria-hidden="true">01</span>
+              <h3>Backend &amp; Arquitectura</h3>
+              <p>Diseño de APIs REST y microservicios en .NET 8 con Clean Architecture, Repository Pattern, validaciones y logging estructurado.</p>
             </article>
-
-            <article class="card">
-              <h3>Git: Desarrollo Colaborativo</h3>
-              <p>EducaciónIT · 12 horas cronológicas · 2026</p>
-              <p style="margin-top:12px">
-                <a href="assets/certificado-git-desarrollo-colaborativo-educacionit.pdf" target="_blank" rel="noopener noreferrer">
-                  Ver certificado ↗
-                </a>
-              </p>
+            <article class="card pillar">
+              <span class="pillar-icon" aria-hidden="true">02</span>
+              <h3>Frontend &amp; Usabilidad</h3>
+              <p>Interfaces claras y responsivas con HTML5, CSS3, JavaScript y TypeScript, cuidando la experiencia de usuario y la accesibilidad.</p>
+            </article>
+            <article class="card pillar">
+              <span class="pillar-icon" aria-hidden="true">03</span>
+              <h3>Calidad &amp; Colaboración</h3>
+              <p>Flujos colaborativos con Git/GitHub, análisis de requerimientos, testing funcional y metodologías ágiles.</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contacto">
-      <div class="container section-title">
-        <h2>Contacto</h2>
-        <div>
-          <div class="contact">
-            <h3>Contacto profesional</h3>
-            <p>
-              Para consultas sobre desarrollo web, software o servicios profesionales,
-              podés comunicarte mediante los datos que figuren aquí.
-            </p>
-            <div class="contact-row">
-              <a class="btn" href="mailto:noelitasanabria@gmail.com">Correo electrónico</a>
+    <!-- Proyectos destacados -->
+    <section class="section" id="proyectos">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-kicker mono">02 / Portfolio</span>
+          <h2>Proyectos</h2>
+        </div>
+
+        <div class="section-body">
+          <div class="projects-header reveal">
+            <div>
+              <p class="lead">Proyectos reales publicados en mi GitHub.</p>
+              <p class="muted">Filtrá por área para explorar backend, frontend o trabajo colaborativo.</p>
             </div>
-            <p style="font-size:.9rem;margin-top:18px">
-              Antes de publicar: reemplazar <strong>noelitasanabria@gmail.com</strong> por tu correo profesional.
+
+            <div class="filter-bar" role="tablist" aria-label="Filtrar proyectos por categoría">
+              <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">Todos</button>
+              <button class="filter-btn" type="button" data-filter="backend" role="tab" aria-selected="false">Backend .NET</button>
+              <button class="filter-btn" type="button" data-filter="frontend" role="tab" aria-selected="false">Frontend / TS</button>
+              <button class="filter-btn" type="button" data-filter="team" role="tab" aria-selected="false">En equipo</button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <!-- Proyecto 1 -->
+            <article class="card project-card featured reveal" data-category="backend">
+              <div class="project-top">
+                <span class="badge-accent">Proyecto destacado</span>
+                <span class="mono project-lang">C# · .NET 8</span>
+              </div>
+              <h3>Microservicios E-Commerce (.NET)</h3>
+              <p>
+                Backend distribuido con Clean Architecture y 3 microservicios independientes (<code>Customer.Api</code>, <code>Product.Api</code> y <code>Order.Api</code>), bases de datos separadas en SQL Server y comunicación HTTP para validar clientes y descontar stock automáticamente.
+              </p>
+              <ul class="tech-list" aria-label="Tecnologías utilizadas">
+                <li>.NET 8</li>
+                <li>Clean Architecture</li>
+                <li>EF Core</li>
+                <li>SQL Server</li>
+                <li>FluentValidation</li>
+                <li>AutoMapper</li>
+                <li>Serilog</li>
+                <li>Swagger</li>
+              </ul>
+              <div class="project-footer">
+                <a class="link-arrow" href="https://github.com/Noelia-Sanabria/Microservicios-Ecommerce-DotNet" target="_blank" rel="noopener noreferrer">
+                  Ver repositorio y documentación ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Proyecto 2 -->
+            <article class="card project-card reveal" data-category="backend team">
+              <div class="project-top">
+                <span class="badge-subtle">Ingeniería de Software</span>
+                <span class="mono project-lang">C# · .NET</span>
+              </div>
+              <h3>Sistema de Gestión — Ferretería</h3>
+              <p>
+                Aplicación integral desarrollada en equipo para la cátedra de Ingeniería de Software (ISTEA) con más de 50 commits, modelado de dominio, lógica de negocio y control de versiones colaborativo.
+              </p>
+              <ul class="tech-list" aria-label="Tecnologías utilizadas">
+                <li>C#</li>
+                <li>POO</li>
+                <li>Ingeniería de Software</li>
+                <li>Git Colaborativo</li>
+              </ul>
+              <div class="project-footer">
+                <a class="link-arrow" href="https://github.com/Noelia-Sanabria/Ferreteria" target="_blank" rel="noopener noreferrer">
+                  Ver código en GitHub ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Proyecto 3 -->
+            <article class="card project-card reveal" data-category="frontend team">
+              <div class="project-top">
+                <span class="badge-subtle">Trabajo en equipo · 82 commits</span>
+                <span class="mono project-lang">JavaScript</span>
+              </div>
+              <h3>E-Commerce Web Cliente</h3>
+              <p>
+                Tienda web colaborativa organizada con 16 ramas de features: catálogo por categorías, buscador, carrito persistente en LocalStorage, modales de confirmación y feedback visual al usuario.
+              </p>
+              <ul class="tech-list" aria-label="Tecnologías utilizadas">
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>LocalStorage</li>
+                <li>GitFlow</li>
+              </ul>
+              <div class="project-footer">
+                <a class="link-arrow" href="https://github.com/Noelia-Sanabria/Ecommers-LabAppWebCliente" target="_blank" rel="noopener noreferrer">
+                  Ver código en GitHub ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Proyecto 4 -->
+            <article class="card project-card reveal" data-category="frontend">
+              <div class="project-top">
+                <span class="badge-subtle">Aplicación web</span>
+                <span class="mono project-lang">TypeScript</span>
+              </div>
+              <h3>Lista de Compra Inteligente</h3>
+              <p>
+                Aplicación orientada a la productividad cotidiana para gestionar listas de compras, ítems pendientes y recordatorios con tipado estricto e interfaz clara.
+              </p>
+              <ul class="tech-list" aria-label="Tecnologías utilizadas">
+                <li>TypeScript</li>
+                <li>UX / UI</li>
+                <li>Gestión de estado</li>
+              </ul>
+              <div class="project-footer">
+                <a class="link-arrow" href="https://github.com/Noelia-Sanabria/ListaCompraInteligente" target="_blank" rel="noopener noreferrer">
+                  Ver código en GitHub ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Proyecto 5 -->
+            <article class="card project-card reveal" data-category="frontend">
+              <div class="project-top">
+                <span class="badge-subtle">IA &amp; Frontend</span>
+                <span class="mono project-lang">TypeScript</span>
+              </div>
+              <h3>MejoraAppIA</h3>
+              <p>
+                Aplicación desarrollada en TypeScript enfocada en incorporar flujos asistidos por inteligencia artificial para optimizar tareas y mejorar la experiencia del usuario.
+              </p>
+              <ul class="tech-list" aria-label="Tecnologías utilizadas">
+                <li>TypeScript</li>
+                <li>Integración IA</li>
+                <li>Frontend moderno</li>
+              </ul>
+              <div class="project-footer">
+                <a class="link-arrow" href="https://github.com/Noelia-Sanabria/MejoraAppIA" target="_blank" rel="noopener noreferrer">
+                  Ver código en GitHub ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Proyecto 6 -->
+            <article class="card project-card reveal" data-category="frontend">
+              <div class="project-top">
+                <span class="badge-subtle">Web &amp; Gestión</span>
+                <span class="mono project-lang">Web</span>
+              </div>
+              <h3>Proyecto La Escuelita de Fútbol</h3>
+              <p>
+                Sitio web diseñado y desarrollado con foco en presentación institucional, estructura semántica, diseño responsivo y navegación intuitiva.
+              </p>
+              <ul class="tech-list" aria-label="Tecnologías utilizadas">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Responsive Design</li>
+              </ul>
+              <div class="project-footer">
+                <a class="link-arrow" href="https://github.com/Noelia-Sanabria/Proyecto-La-Escuelita-Futbol" target="_blank" rel="noopener noreferrer">
+                  Ver código en GitHub ↗
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="section-cta reveal">
+            <a class="btn btn-outline" href="https://github.com/Noelia-Sanabria?tab=repositories" target="_blank" rel="noopener noreferrer">
+              Ver todos mis repositorios en GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formación académica -->
+    <section class="section" id="formacion">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-kicker mono">03 / Educación</span>
+          <h2>Formación</h2>
+        </div>
+
+        <div class="section-body reveal">
+          <article class="card education-card">
+            <div class="edu-header">
+              <div>
+                <span class="badge-accent">Carrera Terciaria · 2025 – 2026</span>
+                <h3>Tecnicatura Superior en Desarrollo de Software</h3>
+                <p class="edu-org">ISTEA · Instituto Privado Incorporado a la Enseñanza Oficial (Resol-2025-757-GCABA-MEDGC)</p>
+              </div>
+              <div class="gpa-box" aria-label="Promedio general 8.8 sobre 10">
+                <span class="gpa-label">Promedio</span>
+                <strong class="mono">8.8</strong>
+              </div>
+            </div>
+
+            <p class="muted">
+              Formación integral de 2 años y <strong>1.609 horas</strong> orientada a ingeniería de software, desarrollo web cliente y servidor, bases de datos relacionales y no relacionales, arquitectura, experiencia de usuario, aplicaciones móviles, redes, testing y metodologías ágiles.
             </p>
+
+            <div class="edu-links">
+              <a class="link-arrow" href="https://www.istea.edu.ar/tecnicatura-superior-en-desarrollo-de-software" target="_blank" rel="noopener noreferrer">
+                Ver programa oficial de ISTEA ↗
+              </a>
+
+              <!--
+                CUANDO TENGAS EL CERTIFICADO/ANALÍTICO FINAL DE ISTEA:
+                1. Guardá el PDF en: assets/certificado-istea.pdf
+                2. Quitá los comentarios de estas líneas:
+                <a class="link-arrow" href="assets/certificado-istea.pdf" target="_blank" rel="noopener noreferrer">
+                  Ver constancia / título ISTEA ↗
+                </a>
+              -->
+            </div>
+
+            <!-- Desplegable interactivo de materias destacadas -->
+            <div class="accordion">
+              <button class="accordion-trigger" id="subjects-toggle" type="button" aria-expanded="false" aria-controls="subjects-panel">
+                <span>Ver materias y calificaciones destacadas (ISTEA)</span>
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              <div class="accordion-panel" id="subjects-panel" hidden>
+                <div class="subjects-grid">
+                  <div class="subject-item"><span>Ingeniería de Software</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Aplicaciones Web Cliente</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Laboratorio Aplicaciones Web Cliente</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Experiencia de Usuario (UX)</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Pruebas de Software (QA)</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Metodologías Ágiles</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Matemática</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Estadística y Probabilidad</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Derecho Informático</span><strong class="mono grade">10</strong></div>
+                  <div class="subject-item"><span>Programación</span><strong class="mono grade">9</strong></div>
+                  <div class="subject-item"><span>Bases de Datos Relacionales</span><strong class="mono grade">9</strong></div>
+                  <div class="subject-item"><span>Arquitectura de Computadoras</span><strong class="mono grade">9</strong></div>
+                  <div class="subject-item"><span>Aplicaciones Web Servidor</span><strong class="mono grade">8</strong></div>
+                  <div class="subject-item"><span>Laboratorio Bases de Datos</span><strong class="mono grade">8</strong></div>
+                  <div class="subject-item"><span>Redes de Datos</span><strong class="mono grade">8</strong></div>
+                  <div class="subject-item"><span>Bases de Datos No Relacionales</span><strong class="mono grade">7</strong></div>
+                </div>
+                <p class="subjects-note">
+                  Además cursadas y en instancia de cierre final (Dic 2026): <em>Laboratorio Aplicaciones Web Servidor</em>, <em>Aplicaciones Móviles</em> y <em>Ética General</em>.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competencias / Stack técnico -->
+    <section class="section" id="competencias">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-kicker mono">04 / Habilidades</span>
+          <h2>Stack técnico</h2>
+        </div>
+
+        <div class="section-body reveal">
+          <p class="lead">Tecnologías, herramientas y prácticas que aplico en mis proyectos.</p>
+
+          <div class="skills-grid">
+            <article class="card skill-group">
+              <h3>Backend &amp; Arquitectura</h3>
+              <div class="tags">
+                <span class="tag">C#</span>
+                <span class="tag">.NET 8</span>
+                <span class="tag">ASP.NET Core Web API</span>
+                <span class="tag">Microservicios</span>
+                <span class="tag">Clean Architecture</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Entity Framework Core</span>
+                <span class="tag">FluentValidation</span>
+                <span class="tag">AutoMapper</span>
+                <span class="tag">Serilog</span>
+                <span class="tag">Swagger / OpenAPI</span>
+              </div>
+            </article>
+
+            <article class="card skill-group">
+              <h3>Frontend &amp; Web</h3>
+              <div class="tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript (ES6+)</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Diseño Responsivo</span>
+                <span class="tag">UX / UI</span>
+                <span class="tag">PWA</span>
+              </div>
+            </article>
+
+            <article class="card skill-group">
+              <h3>Bases de Datos</h3>
+              <div class="tags">
+                <span class="tag">SQL Server</span>
+                <span class="tag">Modelado Relacional</span>
+                <span class="tag">Migrations Code First</span>
+                <span class="tag">Bases de Datos NoSQL</span>
+              </div>
+            </article>
+
+            <article class="card skill-group">
+              <h3>Herramientas &amp; Calidad</h3>
+              <div class="tags">
+                <span class="tag">Git &amp; GitHub</span>
+                <span class="tag">GitFlow</span>
+                <span class="tag">Visual Studio</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">Pruebas de Software</span>
+                <span class="tag">Metodologías Ágiles</span>
+                <span class="tag">IA aplicada a productividad</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificaciones -->
+    <section class="section" id="certificaciones">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-kicker mono">05 / Credenciales</span>
+          <h2>Certificaciones</h2>
+        </div>
+
+        <div class="section-body">
+          <p class="lead reveal">Cursos y certificaciones que complementan mi formación en desarrollo de software.</p>
+
+          <div class="certs-grid">
+            <article class="card cert-card reveal">
+              <div class="cert-meta">
+                <span class="cert-issuer">EducaciónIT</span>
+                <span class="mono cert-date">Ago 2026</span>
+              </div>
+              <h3>Git: Desarrollo Colaborativo</h3>
+              <p class="muted">12 horas cronológicas · Flujos de trabajo en equipo, ramas, pull requests y resolución de conflictos.</p>
+              <div class="cert-actions">
+                <button class="btn btn-sm btn-outline preview-cert-btn" type="button" data-cert-title="Git: Desarrollo Colaborativo — EducaciónIT" data-cert-src="assets/certificado-git-desarrollo-colaborativo-educacionit.pdf" data-cert-type="pdf">
+                  Vista previa
+                </button>
+                <a class="link-arrow" href="assets/certificado-git-desarrollo-colaborativo-educacionit.pdf" target="_blank" rel="noopener noreferrer">
+                  Abrir PDF ↗
+                </a>
+              </div>
+            </article>
+
+            <article class="card cert-card reveal">
+              <div class="cert-meta">
+                <span class="cert-issuer">EducaciónIT</span>
+                <span class="mono cert-date">Ago 2025</span>
+              </div>
+              <h3>Inteligencia Artificial y Productividad</h3>
+              <p class="muted">18 horas cronológicas · Uso estratégico de herramientas de IA para automatización y desarrollo.</p>
+              <div class="cert-actions">
+                <button class="btn btn-sm btn-outline preview-cert-btn" type="button" data-cert-title="Inteligencia Artificial y Productividad — EducaciónIT" data-cert-src="assets/certificado-ia-productividad-educacionit.pdf" data-cert-type="pdf">
+                  Vista previa
+                </button>
+                <a class="link-arrow" href="assets/certificado-ia-productividad-educacionit.pdf" target="_blank" rel="noopener noreferrer">
+                  Abrir PDF ↗
+                </a>
+              </div>
+            </article>
+
+            <article class="card cert-card reveal">
+              <div class="cert-meta">
+                <span class="cert-issuer">Coderhouse · PedidosYa</span>
+                <span class="mono cert-date">Dic 2024</span>
+              </div>
+              <h3>Desarrollo Web</h3>
+              <p class="muted">38 horas · 10 semanas · Maquetación moderna, HTML5, CSS3, diseño responsivo y buenas prácticas web.</p>
+              <div class="cert-actions">
+                <button class="btn btn-sm btn-outline preview-cert-btn" type="button" data-cert-title="Desarrollo Web — Coderhouse" data-cert-src="assets/certificado-desarrollo-web-coderhouse.png" data-cert-type="image">
+                  Vista previa
+                </button>
+                <a class="link-arrow" href="assets/certificado-desarrollo-web-coderhouse.png" target="_blank" rel="noopener noreferrer">
+                  Abrir imagen ↗
+                </a>
+              </div>
+            </article>
+
+            <!--
+              CUANDO TENGAS TU TÍTULO / CERTIFICADO DE ISTEA ESTA SEMANA:
+              Guardalo en assets/certificado-istea.pdf y descomentá esta tarjeta:
+
+            <article class="card cert-card reveal">
+              <div class="cert-meta">
+                <span class="cert-issuer">ISTEA</span>
+                <span class="mono cert-date">Dic 2026</span>
+              </div>
+              <h3>Tecnicatura Superior en Desarrollo de Software</h3>
+              <p class="muted">1.609 horas · 23 materias aprobadas · Promedio general 8.8.</p>
+              <div class="cert-actions">
+                <button class="btn btn-sm btn-outline preview-cert-btn" type="button" data-cert-title="Tecnicatura Superior en Desarrollo de Software — ISTEA" data-cert-src="assets/certificado-istea.pdf" data-cert-type="pdf">
+                  Vista previa
+                </button>
+                <a class="link-arrow" href="assets/certificado-istea.pdf" target="_blank" rel="noopener noreferrer">
+                  Abrir PDF ↗
+                </a>
+              </div>
+            </article>
+            -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+      <div class="container section-layout">
+        <div class="section-aside">
+          <span class="section-kicker mono">06 / Contacto</span>
+          <h2>Hablemos</h2>
+        </div>
+
+        <div class="section-body reveal">
+          <div class="contact-card">
+            <div class="contact-copy">
+              <span class="contact-kicker mono">Córdoba, Argentina · Remoto / Híbrido</span>
+              <h3>¿Buscás una desarrolladora comprometida para tu equipo?</h3>
+              <p>
+                Estoy abierta a oportunidades laborales en desarrollo Backend (.NET / C#), Frontend o Full Stack, así como proyectos freelance. Escribime por el canal que te resulte más cómodo.
+              </p>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-label">Correo electrónico</span>
+                <div class="contact-value-row">
+                  <a href="mailto:noelitasanabria@gmail.com">noelitasanabria@gmail.com</a>
+                  <button class="copy-btn" id="copy-email" type="button" data-copy="noelitasanabria@gmail.com">Copiar</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Teléfono / WhatsApp</span>
+                <div class="contact-value-row">
+                  <a href="tel:+5493516344279">+54 9 351 634-4279</a>
+                  <button class="copy-btn" id="copy-phone" type="button" data-copy="+54 9 351 634-4279">Copiar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-light" href="https://wa.me/5493516344279?text=Hola%20Noelia%2C%20vi%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20contactarte." target="_blank" rel="noopener noreferrer">
+                Escribir por WhatsApp ↗
+              </a>
+              <a class="btn btn-dark-outline" href="mailto:noelitasanabria@gmail.com">
+                Enviar correo
+              </a>
+              <a class="btn btn-dark-outline" href="https://www.linkedin.com/in/noelitas-sanabria-53bb44298/" target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
+              </a>
+              <a class="btn btn-dark-outline" href="https://github.com/Noelia-Sanabria" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <span>© 2026 Noelia Elisabet Sanabria</span>
-      <a href="privacidad.html">Política de privacidad</a>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="current-year">2026</span> Noelia Elisabet Sanabria · Córdoba, Argentina</span>
+      <div class="footer-links">
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="#inicio">Volver arriba ↑</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Modal para vista previa de certificados -->
+  <div class="modal-backdrop" id="cert-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Certificado</h3>
+        <div class="modal-header-actions">
+          <a class="btn btn-sm btn-outline" id="modal-open-tab" href="#" target="_blank" rel="noopener noreferrer">Abrir aparte ↗</a>
+          <button class="icon-btn" id="modal-close" type="button" aria-label="Cerrar ventana">✕</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Notificación Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
